@@ -1,0 +1,329 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Merriweather", serif;
+}
+
+body {
+  background: url(/images/bg.jpg)
+    linear-gradient(90deg, #f7f5f5 0%, #fff5f5f2 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  position: relative;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Mode clair pour le body */
+body.light {
+  background: url(/images/bg.jpg)
+    linear-gradient(90deg, #f7f5f5 0%, #fff5f5f2 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #000000;
+}
+
+/* Mode sombre pour le body */
+body.dark {
+  background: url(/images/bg.jpg)
+    linear-gradient(90deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.9) 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+}
+
+/* Mode clair par défaut */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Mode sombre */
+.dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin: auto auto;
+  padding: 0 24px;
+  margin-top: 5px;
+  position: fixed;
+  z-index: 500;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+
+.logo h1 {
+  font-size: 0.8em;
+}
+
+.logo img {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.8em;
+  transition: color 0.3s ease;
+}
+
+/* Header en mode clair - quand body a la classe light */
+body.light header nav ul li a {
+  color: #000000;
+}
+
+body.light header .logo h1 {
+  color: #000000;
+}
+
+/* Header en mode sombre - quand body a la classe dark */
+body.dark header nav ul li a {
+  color: #ffffff;
+}
+
+body.dark header .logo h1 {
+  color: #fdfdfd;
+}
+
+.main-content {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-content .container {
+  padding: 0 50px;
+  margin: auto auto;
+  position: relative;
+  width: 100%;
+}
+
+.main-content .container .content-hero {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-content .container .title {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 25px;
+  width: 52%;
+  margin-top: -50px;
+}
+
+.title h1 {
+  font-size: 5.9em;
+  line-height: auto;
+  letter-spacing: 0.4px;
+  font-family: "Playfair Display", serif;
+}
+
+.title p {
+  font-size: 2.1em;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.title p .smp {
+  color: #d41c4a;
+  font-weight: 900;
+}
+
+.hero-code {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.editor {
+  width: 420px;
+  background-color: #0f172a;
+  border-radius: 16px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  font-family: "Fira Code", monospace;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.editor-header {
+  display: flex;
+  background-color: #020617;
+  padding: 0.75rem 1rem;
+  gap: 8px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.red {
+  background-color: #ef4444;
+}
+
+.yellow {
+  background-color: #f59e0b;
+}
+
+.green {
+  background-color: #22c55e;
+}
+
+.editor-code {
+  padding: 1.5rem;
+}
+
+.line {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 1.2s steps(30, end) forwards;
+}
+
+.l1 {
+  animation-delay: 0.2s;
+  color: rgb(212, 226, 7);
+}
+.l2 {
+  animation-delay: 1.4s;
+  color: rgb(226, 7, 43);
+}
+.l3 {
+  animation-delay: 2.6s;
+  color: rgb(226, 7, 43);
+}
+.l4 {
+  animation-delay: 3.8s;
+  color: rgb(226, 7, 43);
+}
+.l5 {
+  animation-delay: 5s;
+  color: rgb(226, 7, 43);
+}
+.l6 {
+  animation-delay: 6.2s;
+  color: rgb(212, 226, 7);
+}
+
+.color-editor {
+  color: #22c55e;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.about-me {
+  background-color: #ffffff;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 40%;
+  height: 100vh;
+  z-index: 1000;
+  transform: translateX(100%);
+  transition: transform 0.6s ease;
+}
+
+.about-me:target {
+  transform: translateX(0);
+}
+
+.close-btn {
+  font-size: 1rem;
+  color: rgb(243, 21, 21);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.about-me .container {
+  padding: 50px 20px;
+  margin: auto;
+  width: 100%;
+}
+
+.me {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.logo-me {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.logo-me img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+
+.content-text-me {
+  padding: 20px 10px;
+}
+
+.content-text-me p {
+  font-family: "Crimson Text", serif;
+  font-size: 1.2em;
+}
+
+
+.fac {
+  height: 100vh;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
