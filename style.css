@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap");
 * {
   padding: 0;
   margin: 0;
@@ -291,7 +291,6 @@ body.dark header .logo h1 {
 .me {
   display: flex;
   flex-direction: column;
-
 }
 
 .logo-me {
@@ -307,7 +306,6 @@ body.dark header .logo h1 {
   border-radius: 50%;
 }
 
-
 .content-text-me {
   padding: 20px 10px;
 }
@@ -317,6 +315,62 @@ body.dark header .logo h1 {
   font-size: 1.2em;
 }
 
+.skills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: auto auto;
+  margin: auto auto;
+  overflow: hidden;
+}
+
+.skills-container {
+  max-width: 1000px;
+  padding: 20px 45px;
+  margin: auto auto;
+}
+
+.skills-container h2 {
+  font-size: 2.1em;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 0.05em;
+}
+
+.row-skills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  animation: slide-left 15s linear infinite alternate;
+}
+
+@keyframes slide-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.skill-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.skill-icon h3 {
+  font-size: 0.8em;
+
+  letter-spacing: 0.05em;
+  color: #000;
+}
 
 .fac {
   height: 100vh;
